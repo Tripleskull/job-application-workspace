@@ -1,0 +1,111 @@
+% Minimal article-style CV (English).
+% No external packages beyond what every TeX distribution ships. Single
+% column, no icons, no colours. The "engineer who wants their CV to look
+% like a man page" choice.
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=2pt}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\pagenumbering{gobble}
+
+\newcommand{\role}[4]{%
+  \noindent\textbf{#1} \hfill #4 \\
+  \textit{#2}, #3 \par\smallskip}
+
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Jane Doe}}\\[2pt]
+[Your one-line professional tagline]\\[4pt]
+\href{mailto:jane.doe@example.com}{jane.doe@example.com}
+\quad\textbar\quad [+00 000 000 000]
+\quad\textbar\quad [City, Country]
+% \quad\textbar\quad \href{https://example.com/janedoe}{example.com/janedoe}
+\end{center}
+
+\section*{Profile}
+[Two or three short sentences describing who you are professionally.
+Focus on what you do, the kinds of problems you solve, and the value you
+bring. Avoid jargon.]
+
+\section*{Experience}
+
+\role{[Role title]}{[Employer]}{[City]}{YYYY--present}
+\begin{itemize}
+  \item {[Bullet describing scope, technology, or outcome.]}
+  \item {[Bullet describing scope, technology, or outcome.]}
+  \item {[Bullet describing scope, technology, or outcome.]}
+\end{itemize}
+
+\role{[Earlier role title]}{[Employer]}{[City]}{YYYY--YYYY}
+\begin{itemize}
+  \item {[Bullet describing scope, technology, or outcome.]}
+  \item {[Bullet describing scope, technology, or outcome.]}
+\end{itemize}
+
+\section*{Education}
+
+\role{[Degree, field]}{[Institution]}{[City]}{YYYY--YYYY}
+\noindent [One or two lines about focus areas, methods, or notable coursework.]
+
+\medskip
+\role{[Earlier degree]}{[Institution]}{[City]}{YYYY--YYYY}
+
+\section*{Skills}
+
+\noindent
+\textbf{Languages:} [e.g. Python, TypeScript, Go]\\
+\textbf{Frameworks:} [e.g. React, FastAPI, Spring]\\
+\textbf{Data \& platform:} [e.g. PostgreSQL, Kafka, Snowflake]\\
+\textbf{Cloud \& infra:} [e.g. AWS, Terraform, Docker]\\
+\textbf{Tooling:} [e.g. Git, GitHub Actions, pytest]
+
+\section*{Languages}
+\noindent
+[Language] (Native) \quad\textbullet\quad [Language] (Fluent) \quad\textbullet\quad [Language] (Conversational)
+
+% Optional sections — uncomment as needed.
+
+% \section*{Open source}
+% \begin{itemize}
+%   \item \textbf{[Project name]} — [short description, link]
+%   \item \textbf{[Project name]} — [short description, link]
+% \end{itemize}
+
+% \section*{Selected projects}
+% \role{[Project title]}{[Context]}{}{YYYY}
+% \noindent [One-paragraph description.]
+
+% \section*{Publications}
+% \begin{itemize}
+%   \item {[Author list]}, \textit{[Title]}, [Venue], YYYY.
+% \end{itemize}
+
+% \section*{Talks}
+% \begin{itemize}
+%   \item {[Talk title]}, \textit{[Venue / event]}, YYYY.
+% \end{itemize}
+
+% \section*{Certifications}
+% \begin{itemize}
+%   \item {[Certification]}, [Issuer], YYYY.
+% \end{itemize}
+
+% \section*{Awards}
+% \begin{itemize}
+%   \item {[Award]}, [Issuer], YYYY.
+% \end{itemize}
+
+% \section*{Volunteering}
+% \role{[Role]}{[Organisation]}{[City]}{YYYY--present}
+
+\end{document}

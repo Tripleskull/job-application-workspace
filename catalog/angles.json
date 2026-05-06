@@ -1,0 +1,197 @@
+{
+  "tracks": [
+    {
+      "id": "backend-engineering",
+      "label": "Backend Engineering",
+      "cv_focus": [
+        "services and APIs",
+        "distributed systems",
+        "databases and storage",
+        "performance and observability",
+        "language depth"
+      ],
+      "cover_letter_focus": [
+        "building things that stay up",
+        "careful tradeoffs",
+        "ownership of production"
+      ],
+      "optional_sections": [
+        "selected-projects",
+        "open-source-contributions"
+      ]
+    },
+    {
+      "id": "frontend-engineering",
+      "label": "Frontend Engineering",
+      "cv_focus": [
+        "TypeScript and modern frameworks",
+        "design systems",
+        "accessibility",
+        "browser performance",
+        "testing"
+      ],
+      "cover_letter_focus": [
+        "user empathy",
+        "design partnership",
+        "end-to-end product quality"
+      ],
+      "optional_sections": [
+        "selected-projects",
+        "open-source-contributions"
+      ]
+    },
+    {
+      "id": "platform-infra",
+      "label": "Platform / Infrastructure",
+      "cv_focus": [
+        "Kubernetes and containers",
+        "Terraform and IaC",
+        "cloud platforms",
+        "CI/CD",
+        "observability and SRE"
+      ],
+      "cover_letter_focus": [
+        "enabling other engineers",
+        "paving paths",
+        "reducing toil"
+      ],
+      "optional_sections": [
+        "selected-projects",
+        "certifications",
+        "open-source-contributions"
+      ]
+    },
+    {
+      "id": "data-engineering",
+      "label": "Data Engineering",
+      "cv_focus": [
+        "pipelines",
+        "data platforms",
+        "SQL and PySpark",
+        "Delta Lake and Databricks",
+        "data modelling",
+        "maintainability and reproducibility"
+      ],
+      "cover_letter_focus": [
+        "building reliable data foundations",
+        "improving workflows",
+        "structured technical delivery"
+      ],
+      "optional_sections": [
+        "selected-projects",
+        "open-source-contributions"
+      ]
+    },
+    {
+      "id": "data-analytics",
+      "label": "Data Analytics",
+      "cv_focus": [
+        "decision support",
+        "KPI logic",
+        "analytical structuring",
+        "dashboards",
+        "communication of findings"
+      ],
+      "cover_letter_focus": [
+        "turning complex data into clear insight",
+        "making analysis practically useful",
+        "supporting better decisions"
+      ],
+      "optional_sections": [
+        "selected-projects",
+        "teaching-and-communication"
+      ]
+    },
+    {
+      "id": "machine-learning",
+      "label": "Machine Learning",
+      "cv_focus": [
+        "ML and DL frameworks",
+        "model training and evaluation",
+        "MLOps and productionisation",
+        "feature engineering",
+        "experimentation"
+      ],
+      "cover_letter_focus": [
+        "shipping ML in production",
+        "experimental rigour",
+        "translating problems into models"
+      ],
+      "optional_sections": [
+        "publications-talks",
+        "selected-projects",
+        "awards"
+      ]
+    },
+    {
+      "id": "data-science",
+      "label": "Data Science",
+      "cv_focus": [
+        "applied statistics",
+        "hypothesis testing",
+        "experimental design",
+        "analytical modelling",
+        "communication of findings"
+      ],
+      "cover_letter_focus": [
+        "analytical rigour",
+        "structured reasoning under uncertainty",
+        "turning data into decisions"
+      ],
+      "optional_sections": [
+        "publications-talks",
+        "selected-projects",
+        "teaching-and-communication"
+      ]
+    },
+    {
+      "id": "communicator-teacher",
+      "label": "Communicator / Teacher",
+      "cv_focus": [
+        "communication",
+        "teaching and facilitation",
+        "structured delivery",
+        "stakeholder understanding",
+        "technical adaptability"
+      ],
+      "cover_letter_focus": [
+        "translating complex material into practical value",
+        "trust and collaboration",
+        "clear explanation and audience awareness"
+      ],
+      "optional_sections": [
+        "teaching-and-communication",
+        "publications-talks",
+        "leadership-and-collaboration"
+      ]
+    },
+    {
+      "id": "general",
+      "label": "General",
+      "cv_focus": [
+        "balanced technical profile",
+        "transferable strengths",
+        "communication",
+        "adaptability"
+      ],
+      "cover_letter_focus": [
+        "motivation",
+        "versatility",
+        "structured learning",
+        "practical contribution"
+      ],
+      "optional_sections": [
+        "leadership-and-collaboration",
+        "selected-projects"
+      ]
+    }
+  ],
+  "rules": {
+    "languages": [
+      "en",
+      "da"
+    ],
+    "public_github_only": true,
+    "private_github_allowed": false
+  }
+}

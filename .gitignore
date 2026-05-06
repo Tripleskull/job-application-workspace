@@ -1,0 +1,64 @@
+# LaTeX intermediates
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.run.xml
+*.bcf
+*.nav
+*.snm
+*.vrb
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
+
+# Scratch / staging
+.scratch/
+
+# ---------------------------------------------------------------------------
+# Privacy-first defaults
+#
+# By default, your real applications and source-material are NOT tracked.
+# This protects you from accidentally committing private profile facts,
+# job ads, notes, metadata, or exported PDFs.
+#
+# The bundled fictional sample (Jane Doe / Acme Corp) is explicitly opted
+# in via the `!` whitelist rules below — it ships with the template so a
+# fresh user can compile a worked example out of the box.
+#
+# If you want to publish a sanitised example of your own work, add an
+# explicit whitelist line for that folder.
+# ---------------------------------------------------------------------------
+
+data/source-material/**
+data/applications/**
+
+# Whitelist the Jane Doe placeholder profile (template content)
+!data/source-material/
+!data/source-material/profile/
+!data/source-material/profile/master-profile.md
+!data/source-material/profile/master_profile.tex
+!data/source-material/profile/README.md
+
+# Whitelist the bundled Acme Corp sample application
+!data/applications/
+!data/applications/2026/
+!data/applications/2026/2026-04-15_Acme-Corp_Junior-Data-Engineer/
+!data/applications/2026/2026-04-15_Acme-Corp_Junior-Data-Engineer/**
+
+# Even inside the whitelisted sample, working PDFs stay out — only the
+# curated copies in exports/ are kept.
+data/applications/**/cv/main.pdf
+data/applications/**/cover-letter/main.pdf

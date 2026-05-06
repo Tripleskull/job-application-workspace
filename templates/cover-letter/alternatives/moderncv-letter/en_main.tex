@@ -1,0 +1,54 @@
+% moderncv letter (English).
+% Pairs naturally with the moderncv CV alternative. Uses moderncv's built-in
+% letter environment, so sender/recipient blocks, opening, and closing are
+% formatted by the package — you write the body.
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{classic}   % options: classic | banking | casual | oldstyle | fancy
+\moderncvcolor{blue}      % match the moderncv CV colour you chose
+
+\usepackage[scale=0.78]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+% Sender (you)
+\name{Jane}{Doe}
+\address{[Street, City]}{[Postcode, Country]}{}
+\phone[mobile]{[+00 000 000 000]}
+\email{jane.doe@example.com}
+% \homepage{example.com/janedoe}
+
+% Recipient
+\recipient{[Hiring manager or team]}{[Company]\\ {[Street, City]}}
+\date{\today}
+\opening{Dear [Name or Hiring Team],}
+\closing{Yours sincerely,}
+% Optional enclosures line:
+% \enclosure[Enclosed:]{CV}
+
+\begin{document}
+\makelettertitle
+
+I am applying for the \textbf{[Role title]} position because [ROLE-SPECIFIC
+MOTIVATION — one or two sentences linking your interest to the actual work in
+this role and to something concrete about the company].
+
+[Short paragraph about your background — what you do, the kinds of problems
+you solve, and the tools or approaches you bring. Keep it concrete; avoid
+generic enthusiasm.]
+
+\begin{itemize}
+\item {[Proof point 1 linked directly to the role]}
+\item {[Proof point 2 linked directly to the role]}
+\end{itemize}
+
+[Short paragraph on the human side of your work — collaboration,
+communication, mentoring, cross-functional partnership, or whatever applies
+to you. Keep it grounded in concrete experience.]
+
+I would welcome the opportunity to discuss how I can contribute to
+[Company] in this role.
+
+\makeletterclosing
+
+\end{document}

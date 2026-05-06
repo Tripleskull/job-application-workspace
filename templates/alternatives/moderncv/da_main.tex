@@ -1,0 +1,87 @@
+% moderncv baseline (dansk).
+% Brug denne i en applikations cv/main.tex hvis du foretrækker moderncv-
+% stilen frem for Bubble CV. Ingen ekstra .sty-filer eller resources nødvendige.
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{classic}   % muligheder: classic | banking | casual | oldstyle | fancy
+\moderncvcolor{blue}      % muligheder: black | blue | burgundy | green | grey | orange | purple | red
+
+\usepackage[scale=0.78]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[danish]{babel}
+
+% Persondata
+\name{Jane}{Doe}
+\title{[Din etliniede professionelle profil]}
+\address{[Vej, By]}{[Postnr., Land]}{}
+\phone[mobile]{[+00 000 000 000]}
+\email{jane.doe@example.com}
+% \homepage{example.com/janedoe}
+% \social[github]{example/janedoe}
+% \social[linkedin]{janedoe}
+
+\begin{document}
+\makecvtitle
+
+\section{Profil}
+[To eller tre korte sætninger, der beskriver, hvem du er fagligt.
+Fokusér på hvad du laver, hvilke problemer du løser, og hvilken værdi
+du bringer. Skriv plansprogligt — som hvis du forklarede en ny kollega,
+hvem du er.]
+
+\section{Erfaring}
+\cventry{ÅÅÅÅ--nu}{[Stillingstitel]}{[Arbejdsgiver]}{[By]}{}{
+\begin{itemize}
+\item {[Bullet om opgaver, teknologi eller resultat.]}
+\item {[Bullet om opgaver, teknologi eller resultat.]}
+\item {[Bullet om opgaver, teknologi eller resultat.]}
+\end{itemize}}
+
+\cventry{ÅÅÅÅ--ÅÅÅÅ}{[Tidligere stilling]}{[Arbejdsgiver]}{[By]}{}{
+\begin{itemize}
+\item {[Bullet om opgaver, teknologi eller resultat.]}
+\item {[Bullet om opgaver, teknologi eller resultat.]}
+\end{itemize}}
+
+\section{Uddannelse}
+\cventry{ÅÅÅÅ--ÅÅÅÅ}{[Uddannelsens titel]}{[Institution]}{[By]}{}{
+[En eller to linjer om fokusområder, metoder eller relevante kurser.]}
+
+\cventry{ÅÅÅÅ--ÅÅÅÅ}{[Tidligere uddannelse]}{[Institution]}{[By]}{}{}
+
+\section{Tekniske kompetencer}
+\cvitem{Sprog}{[fx Python, TypeScript, Go]}
+\cvitem{Frameworks}{[fx React, FastAPI, Spring]}
+\cvitem{Data \& platform}{[fx PostgreSQL, Kafka, Snowflake]}
+\cvitem{Cloud \& infra}{[fx AWS, Terraform, Docker]}
+\cvitem{Værktøjer}{[fx Git, GitHub Actions, pytest]}
+
+\section{Sprog}
+\cvitemwithcomment{[Sprog]}{[Niveau]}{}
+\cvitemwithcomment{[Sprog]}{[Niveau]}{}
+
+% Valgfrie sektioner — kommentér ind efter behov.
+
+% \section{Open source}
+% \cvitem{[Projektnavn]}{[Kort beskrivelse, link]}
+
+% \section{Udvalgte projekter}
+% \cventry{ÅÅÅÅ}{[Projekttitel]}{[Sammenhæng]}{}{}{[Kort beskrivelse i et afsnit.]}
+
+% \section{Publikationer}
+% \cvitem{ÅÅÅÅ}{[Forfatterliste], \textit{[Titel]}, [Sted].}
+
+% \section{Foredrag}
+% \cvitem{ÅÅÅÅ}{[Foredragstitel], \textit{[Arrangement]}.}
+
+% \section{Certificeringer}
+% \cvitem{ÅÅÅÅ}{[Certificering], [Udsteder].}
+
+% \section{Priser}
+% \cvitem{ÅÅÅÅ}{[Pris], [Udsteder].}
+
+% \section{Frivilligt arbejde}
+% \cventry{ÅÅÅÅ--nu}{[Rolle]}{[Organisation]}{[By]}{}{[Én-linjes beskrivelse.]}
+
+\end{document}

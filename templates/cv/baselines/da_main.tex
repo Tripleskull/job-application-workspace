@@ -1,0 +1,151 @@
+\documentclass{article}
+\usepackage{bubblecv}
+
+\begin{document}
+
+\begin{cv}[avatar]{Jane Doe}{[DIN ETLINIES PROFESSIONELLE PROFIL]}
+
+\cvsection[summary]{Profil}
+
+[To eller tre korte afsnit, der beskriver, hvem du er fagligt. Fokusér
+på hvad du laver, hvilke problemer du løser, og hvilken værdi du
+bringer. Skriv plansprogligt — som hvis du forklarede en ny kollega,
+hvem du er.]\\
+
+[Valgfrit afsnit to — din baggrund, hvad der gør din kombination af
+faglighed særlig, og hvilke teams eller problemstillinger du fungerer
+bedst i.]\\
+
+[Valgfrit afsnit tre — hvad du leder efter nu, og hvilke roller eller
+typer af bidrag der motiverer dig.]
+
+\cvsection[education]{Uddannelse}
+
+% bubblecv's cvevent kræver numeriske årstal (\ifnum-sammenligning);
+% udskift 2020/2024 osv. med dine faktiske årstal.
+\begin{cvevent}[2020][2024]
+    \cvname{[Uddannelsens titel],\\ {[Linje eller program]}}
+    \cvdescription{[Institution, By]}
+    [En eller to linjer om fokusområder, metoder eller relevante kurser.]\\
+\end{cvevent}
+
+\begin{cvevent}[2017][2020]
+    \cvname{[Uddannelsens titel],\\ {[Linje eller program]}}
+    \cvdescription{[Institution, By]}
+    [En eller to linjer om fokusområder, metoder eller relevante kurser.]\\
+\end{cvevent}
+
+\cvsection[work]{Erfaring}
+
+\begin{cvevent}[2024][2026]
+    \cvname{[Stillingstitel]}
+    \cvdescription{[Arbejdsgiver, By]}
+    \begin{itemize}
+        \item {[Bullet om opgaver, teknologi eller resultat.]}
+        \item {[Bullet om opgaver, teknologi eller resultat.]}
+        \item {[Bullet om opgaver, teknologi eller resultat.]}
+    \end{itemize}
+\end{cvevent}
+
+\begin{cvevent}
+    \cvname{[Projekt, sideprojekt eller selvstyret arbejde]}
+    \cvdescription{[Sammenhæng — open source, freelance, studieprojekt osv.]}
+    \begin{itemize}
+        \item {[Bullet om opgaver, teknologi eller resultat.]}
+        \item {[Bullet om opgaver, teknologi eller resultat.]}
+    \end{itemize}
+\end{cvevent}
+
+% Valgfrie sektioner — kommentér ind og tilpas efter behov.
+
+% \cvsection[work]{Udvalgte projekter}
+% \begin{cvevent}[2020][2024]
+%     \cvname{[Projekttitel]}
+%     \cvdescription{[Sammenhæng — open source, kunde, studie osv.]}
+%     \begin{itemize}
+%         \item {[Bullet om opgaver, teknologi eller resultat.]}
+%         \item {[Bullet om opgaver, teknologi eller resultat.]}
+%     \end{itemize}
+% \end{cvevent}
+
+% \cvsection[work]{Open source-bidrag}
+% \begin{cvevent}
+%     \cvname{[Projektnavn]}
+%     \cvdescription{[Rolle — vedligeholder, bidragyder osv.]}
+%     [En eller to linjer om hvad du bidrog med og effekten.]
+% \end{cvevent}
+
+% \cvsection[work]{Publikationer}
+% \begin{cvevent}[2024]
+%     \cvname{[Titel]}
+%     \cvdescription{[Forfatterliste, sted]}
+%     [Valgfri etliniet sammendrag.]
+% \end{cvevent}
+
+% \cvsection[work]{Foredrag og formidling}
+% \begin{cvevent}[2024]
+%     \cvname{[Foredrags- eller artikeltitel]}
+%     \cvdescription{[Sted, arrangement eller udgivelse]}
+%     [Valgfri etliniet kontekst.]
+% \end{cvevent}
+
+% \cvsection[work]{Certificeringer}
+% \begin{cvevent}[2024]
+%     \cvname{[Certificering]}
+%     \cvdescription{[Udsteder]}
+% \end{cvevent}
+
+% \cvsection[work]{Priser}
+% \begin{cvevent}[2024]
+%     \cvname{[Pris]}
+%     \cvdescription{[Udsteder]}
+% \end{cvevent}
+
+% \cvsection[work]{Frivilligt arbejde}
+% \begin{cvevent}[2020][2024]
+%     \cvname{[Rolle]}
+%     \cvdescription{[Organisation, By]}
+%     [Etliniet beskrivelse af bidraget.]
+% \end{cvevent}
+
+\cvsidebar
+
+\cvsection[target]{[Virksomhed eller målretning]}
+
+[Kort afsnit om hvorfor rollen passer godt, og hvilken type bidrag der
+er mest relevant. Tilpas blokken efter spor og jobopslag. Brug
+\texttt{catalog/angles.md} som vejledning til, hvilken vægt der passer
+til hvert spor.]
+
+\cvsection[skills]{Professionelle kompetencer}
+
+\cvseparator
+\begin{cvitem}[Personlig kompetence eller arbejdsstil]\end{cvitem}
+\cvseparator
+\begin{cvitem}[Personlig kompetence eller arbejdsstil]\end{cvitem}
+\cvseparator
+\begin{cvitem}[Personlig kompetence eller arbejdsstil]\end{cvitem}
+\cvseparator
+\begin{cvitem}[Personlig kompetence eller arbejdsstil]\end{cvitem}
+\cvseparator
+\begin{cvitem}[Personlig kompetence eller arbejdsstil]\end{cvitem}
+
+\cvsection[skills]{Tekniske kompetencer}
+
+\cvseparator
+\begin{cvitem}\textbf{[Kategori, fx Sprog]:} [værktøjer]\end{cvitem}
+\cvseparator
+\begin{cvitem}\textbf{[Kategori, fx Frameworks]:} [værktøjer]\end{cvitem}
+\cvseparator
+\begin{cvitem}\textbf{[Kategori, fx Data]:} [værktøjer]\end{cvitem}
+\cvseparator
+\begin{cvitem}\textbf{[Kategori, fx Værktøjer]:} [værktøjer]\end{cvitem}
+
+\cvsection[languages]{Sprog}
+
+\cvskill{[Sprog]}{[Niveau]}{1.0}
+\cvskill{[Sprog]}{[Niveau]}{0.8}
+
+\end{cv}
+
+\end{document}

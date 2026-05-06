@@ -1,0 +1,102 @@
+\documentclass{article}
+\usepackage{bubblecv}
+
+\begin{document}
+
+\begin{cv}[avatar]{Jane Doe}{Software engineer focused on data pipelines and applied analytics}
+
+\cvsection[summary]{Profile}
+
+I am a software engineer with a focus on building reliable data pipelines
+and turning operational data into useful analytics. I enjoy working at
+the intersection of software craftsmanship and applied analysis, where
+clean code and clear thinking compound over time.\\
+
+My background combines a CS degree with two years of professional work on
+ETL systems, dimensional modelling and dashboard delivery. I am
+comfortable owning a feature end-to-end, from schema design to the SQL
+that powers the chart on someone's screen.\\
+
+I am looking for a role where I can keep growing as an engineer while
+working close to the data and the people who use it.
+
+\cvsection[education]{Education}
+
+\begin{cvevent}[2020][2024]
+    \cvname{BSc in Computer Science,\\ Software and Data Track}
+    \cvdescription{Example University, Springfield}
+    Coursework in databases, distributed systems, statistics, and software
+    engineering. Final project on incremental ETL design using Apache Airflow.\\
+\end{cvevent}
+
+\cvsection[work]{Experience}
+
+\begin{cvevent}[2024][present]
+    \cvname{Data Engineer}
+    \cvdescription{Northwind Logistics, Springfield}
+    \begin{itemize}
+        \item Designed and shipped batch ETL pipelines moving \texttt{~50M} rows/day from operational Postgres into a Snowflake warehouse.
+        \item Built dimensional models and dbt tests covering the order, shipment and customer domains.
+        \item Worked with the analytics team to retire two legacy spreadsheets and replace them with a single dashboard used by operations.
+    \end{itemize}
+\end{cvevent}
+
+\begin{cvevent}[2023][2024]
+    \cvname{Software Engineering Intern}
+    \cvdescription{Northwind Logistics, Springfield}
+    \begin{itemize}
+        \item Built a small internal CLI for backfilling historical data, reducing a recurring 4-hour manual task to a 20-minute cron job.
+        \item Contributed to the team's testing standards by adding integration tests against a containerised Postgres.
+    \end{itemize}
+\end{cvevent}
+
+\begin{cvevent}
+    \cvname{Open-source contributions}
+    \cvdescription{Public GitHub: github.com/example/janedoe}
+    \begin{itemize}
+        \item Maintainer of \texttt{tiny-dbt-utils}, a small library of dbt macros for slowly-changing dimensions.
+        \item Occasional contributor to the Airflow provider for Snowflake.
+    \end{itemize}
+\end{cvevent}
+
+\cvsidebar
+
+\cvsection[target]{Why Acme Corp}
+
+Acme's data platform team has written publicly about treating internal
+data products with the same rigour as customer-facing software. That
+matches how I want to keep growing — close to product engineers, but
+focused on the layer that makes their decisions auditable.
+
+\cvsection[skills]{Professional Skills}
+
+\cvseparator
+\begin{cvitem}Clear technical writing\end{cvitem}
+\cvseparator
+\begin{cvitem}Cross-functional collaboration\end{cvitem}
+\cvseparator
+\begin{cvitem}Pragmatic problem solving\end{cvitem}
+\cvseparator
+\begin{cvitem}Code review and mentoring (junior interns)\end{cvitem}
+\cvseparator
+\begin{cvitem}Comfort with ambiguity in early-stage data work\end{cvitem}
+
+\cvsection[skills]{Technical Skills}
+
+\cvseparator
+\begin{cvitem}\textbf{Languages:} Python, SQL, a bit of Go\end{cvitem}
+\cvseparator
+\begin{cvitem}\textbf{Data:} PostgreSQL, Snowflake, dbt, Airflow\end{cvitem}
+\cvseparator
+\begin{cvitem}\textbf{Cloud and infra:} AWS (S3, ECS, IAM), Terraform basics, Docker\end{cvitem}
+\cvseparator
+\begin{cvitem}\textbf{Tooling:} Git, GitHub Actions, VS Code, pytest\end{cvitem}
+
+\cvsection[languages]{Languages}
+
+\cvskill{English}{Native}{1.0}
+\cvskill{Spanish}{Conversational}{0.6}
+
+\end{cv}
+
+\end{document}

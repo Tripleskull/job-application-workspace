@@ -1,0 +1,151 @@
+\documentclass{article}
+\usepackage{bubblecv}
+
+\begin{document}
+
+\begin{cv}[avatar]{Jane Doe}{[YOUR ONE-LINE PROFESSIONAL TAGLINE]}
+
+\cvsection[summary]{Profile}
+
+[Two or three short paragraphs describing who you are professionally.
+Focus on what you do, the kind of problems you solve, and the value you
+bring. Avoid jargon — write the way you would describe yourself to a
+new colleague.]\\
+
+[Optional second paragraph — your background, what makes your
+combination of skills distinctive, the kinds of teams or problems where
+you do your best work.]\\
+
+[Optional third paragraph — what you are looking for next, the kind of
+roles or impact that motivates you.]
+
+\cvsection[education]{Education}
+
+% bubblecv's cvevent expects numeric years (it does \ifnum comparisons);
+% replace 2020/2024 etc with your actual years.
+\begin{cvevent}[2020][2024]
+    \cvname{[Degree title],\\ {[Programme name]}}
+    \cvdescription{[Institution, City]}
+    [One or two lines about focus areas, methods, or notable coursework.]\\
+\end{cvevent}
+
+\begin{cvevent}[2017][2020]
+    \cvname{[Degree title],\\ {[Programme name]}}
+    \cvdescription{[Institution, City]}
+    [One or two lines about focus areas, methods, or notable coursework.]\\
+\end{cvevent}
+
+\cvsection[work]{Experience}
+
+\begin{cvevent}[2024][2026]
+    \cvname{[Role title]}
+    \cvdescription{[Employer, City]}
+    \begin{itemize}
+        \item {[Bullet describing scope, technology, or outcome.]}
+        \item {[Bullet describing scope, technology, or outcome.]}
+        \item {[Bullet describing scope, technology, or outcome.]}
+    \end{itemize}
+\end{cvevent}
+
+\begin{cvevent}
+    \cvname{[Project, side work, or self-directed engagement]}
+    \cvdescription{[Context — open-source, freelance, study project, etc.]}
+    \begin{itemize}
+        \item {[Bullet describing scope, technology, or outcome.]}
+        \item {[Bullet describing scope, technology, or outcome.]}
+    \end{itemize}
+\end{cvevent}
+
+% Optional sections — uncomment and adapt as needed.
+
+% \cvsection[work]{Selected projects}
+% \begin{cvevent}[2020][2024]
+%     \cvname{[Project title]}
+%     \cvdescription{[Context — open-source, client, study, etc.]}
+%     \begin{itemize}
+%         \item {[Bullet describing scope, technology, or outcome.]}
+%         \item {[Bullet describing scope, technology, or outcome.]}
+%     \end{itemize}
+% \end{cvevent}
+
+% \cvsection[work]{Open-source contributions}
+% \begin{cvevent}
+%     \cvname{[Project name]}
+%     \cvdescription{[Role — maintainer, contributor, etc.]}
+%     [One or two lines describing what you contributed and the impact.]
+% \end{cvevent}
+
+% \cvsection[work]{Publications}
+% \begin{cvevent}[2024]
+%     \cvname{[Title]}
+%     \cvdescription{[Author list, venue]}
+%     [Optional one-line summary.]
+% \end{cvevent}
+
+% \cvsection[work]{Talks and writing}
+% \begin{cvevent}[2024]
+%     \cvname{[Talk or article title]}
+%     \cvdescription{[Venue, event, or publication]}
+%     [Optional one-line context.]
+% \end{cvevent}
+
+% \cvsection[work]{Certifications}
+% \begin{cvevent}[2024]
+%     \cvname{[Certification name]}
+%     \cvdescription{[Issuer]}
+% \end{cvevent}
+
+% \cvsection[work]{Awards}
+% \begin{cvevent}[2024]
+%     \cvname{[Award]}
+%     \cvdescription{[Issuer]}
+% \end{cvevent}
+
+% \cvsection[work]{Volunteering}
+% \begin{cvevent}[2020][2024]
+%     \cvname{[Role]}
+%     \cvdescription{[Organisation, City]}
+%     [One-line description of contribution.]
+% \end{cvevent}
+
+\cvsidebar
+
+\cvsection[target]{[Company or role target]}
+
+[Short paragraph explaining why this role fits and what kind of
+contribution is most relevant. Tailor this block to the chosen track and
+job ad. The catalog under \texttt{catalog/angles.md} suggests which
+emphasis to choose for each track.]
+
+\cvsection[skills]{Professional Skills}
+
+\cvseparator
+\begin{cvitem}[Soft skill or working style]\end{cvitem}
+\cvseparator
+\begin{cvitem}[Soft skill or working style]\end{cvitem}
+\cvseparator
+\begin{cvitem}[Soft skill or working style]\end{cvitem}
+\cvseparator
+\begin{cvitem}[Soft skill or working style]\end{cvitem}
+\cvseparator
+\begin{cvitem}[Soft skill or working style]\end{cvitem}
+
+\cvsection[skills]{Technical Skills}
+
+\cvseparator
+\begin{cvitem}\textbf{[Category, e.g. Languages]:} [tools]\end{cvitem}
+\cvseparator
+\begin{cvitem}\textbf{[Category, e.g. Frameworks]:} [tools]\end{cvitem}
+\cvseparator
+\begin{cvitem}\textbf{[Category, e.g. Data]:} [tools]\end{cvitem}
+\cvseparator
+\begin{cvitem}\textbf{[Category, e.g. Tooling]:} [tools]\end{cvitem}
+
+\cvsection[languages]{Languages}
+
+\cvskill{[Language]}{[Proficiency]}{1.0}
+\cvskill{[Language]}{[Proficiency]}{0.8}
+
+\end{cv}
+
+\end{document}

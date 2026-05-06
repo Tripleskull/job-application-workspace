@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+\pagenumbering{gobble}
+
+\begin{document}
+
+\begin{flushright}
+\textbf{Jane Doe}\\
+123 Example Street, Springfield 12345\\
++1 555 0100\\
+\href{mailto:jane.doe@example.com}{jane.doe@example.com}
+\end{flushright}
+
+\vspace{6mm}
+
+To: Data Platform Hiring Team\\
+Acme Corp\\
+Springfield
+
+\vspace{3mm}
+
+\textbf{Application: Junior Data Engineer}
+
+\vspace{3mm}
+
+Dear Hiring Team
+
+I am applying for the Junior Data Engineer position at Acme Corp because
+the platform team's public writing on treating internal data products with
+the same rigour as customer-facing software is the kind of environment
+where I want to spend the next stage of my career.
+
+My background combines a CS degree with two years of work on ETL pipelines
+and dimensional modelling at Northwind Logistics. I have shipped batch
+pipelines moving tens of millions of rows per day from Postgres into
+Snowflake, written dbt tests against the resulting models, and helped
+retire fragile spreadsheet-based reporting in favour of one dashboard
+operations actually trust.
+
+\begin{itemize}
+\item Designed and operate the order/shipment/customer dimensional models that power Northwind's daily ops dashboard.
+\item Maintain \texttt{tiny-dbt-utils}, a small open-source library of dbt macros, which keeps me honest about API design and testing in the open.
+\end{itemize}
+
+I work well in teams where engineers and analysts review each other's
+work, and I enjoy mentoring interns through their first PRs — both
+because it pays back the help I got, and because writing code review
+comments has made me a better engineer.
+
+I would welcome the opportunity to discuss how I can contribute to Acme's
+data platform team.
+
+\vspace{3mm}
+
+Yours sincerely,\\
+Jane Doe
+
+\end{document}

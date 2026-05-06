@@ -1,0 +1,12 @@
+{
+  "date": "2026-04-15",
+  "company": "Acme Corp",
+  "role": "Junior Data Engineer",
+  "language": "en",
+  "track": "data-engineering",
+  "status": "sample",
+  "root": "data/applications/2026/2026-04-15_Acme-Corp_Junior-Data-Engineer",
+  "job_ad_file": "job-ad/original.txt",
+  "cv_file": "cv/main.tex",
+  "cover_letter_file": "cover-letter/main.tex"
+}

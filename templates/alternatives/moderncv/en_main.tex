@@ -1,0 +1,88 @@
+% moderncv baseline (English).
+% Drop into an application's cv/main.tex when you prefer the moderncv style
+% over Bubble CV. No external resources or .sty files needed beyond what
+% MiKTeX / TeX Live ships out of the box.
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{classic}   % options: classic | banking | casual | oldstyle | fancy
+\moderncvcolor{blue}      % options: black | blue | burgundy | green | grey | orange | purple | red
+
+\usepackage[scale=0.78]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+% Personal data
+\name{Jane}{Doe}
+\title{[Your one-line professional tagline]}
+\address{[Street, City]}{[Postcode, Country]}{}
+\phone[mobile]{[+00 000 000 000]}
+\email{jane.doe@example.com}
+% \homepage{example.com/janedoe}
+% \social[github]{example/janedoe}
+% \social[linkedin]{janedoe}
+
+\begin{document}
+\makecvtitle
+
+\section{Profile}
+[Two or three short sentences describing who you are professionally.
+Focus on what you do, the kinds of problems you solve, and the value you
+bring. Avoid jargon — write the way you would describe yourself to a new
+colleague.]
+
+\section{Experience}
+\cventry{YYYY--present}{[Role title]}{[Employer]}{[City]}{}{
+\begin{itemize}
+\item {[Bullet describing scope, technology, or outcome.]}
+\item {[Bullet describing scope, technology, or outcome.]}
+\item {[Bullet describing scope, technology, or outcome.]}
+\end{itemize}}
+
+\cventry{YYYY--YYYY}{[Earlier role title]}{[Employer]}{[City]}{}{
+\begin{itemize}
+\item {[Bullet describing scope, technology, or outcome.]}
+\item {[Bullet describing scope, technology, or outcome.]}
+\end{itemize}}
+
+\section{Education}
+\cventry{YYYY--YYYY}{[Degree, field]}{[Institution]}{[City]}{}{
+[One or two lines about focus areas, methods, or notable coursework.]}
+
+\cventry{YYYY--YYYY}{[Earlier degree]}{[Institution]}{[City]}{}{}
+
+\section{Technical skills}
+\cvitem{Languages}{[e.g. Python, TypeScript, Go]}
+\cvitem{Frameworks}{[e.g. React, FastAPI, Spring]}
+\cvitem{Data \& platform}{[e.g. PostgreSQL, Kafka, Snowflake]}
+\cvitem{Cloud \& infra}{[e.g. AWS, Terraform, Docker]}
+\cvitem{Tooling}{[e.g. Git, GitHub Actions, pytest]}
+
+\section{Languages}
+\cvitemwithcomment{[Language]}{[Proficiency]}{}
+\cvitemwithcomment{[Language]}{[Proficiency]}{}
+
+% Optional sections — uncomment as needed.
+
+% \section{Open-source}
+% \cvitem{[Project name]}{[Short description, link]}
+% \cvitem{[Project name]}{[Short description, link]}
+
+% \section{Selected projects}
+% \cventry{YYYY}{[Project title]}{[Context]}{}{}{[One-paragraph description.]}
+
+% \section{Publications}
+% \cvitem{YYYY}{[Author list], \textit{[Title]}, [Venue].}
+
+% \section{Talks}
+% \cvitem{YYYY}{[Talk title], \textit{[Venue / event]}.}
+
+% \section{Certifications}
+% \cvitem{YYYY}{[Certification name], [Issuer].}
+
+% \section{Awards}
+% \cvitem{YYYY}{[Award], [Issuer].}
+
+% \section{Volunteering}
+% \cventry{YYYY--present}{[Role]}{[Organisation]}{[City]}{}{[One-line description.]}
+
+\end{document}

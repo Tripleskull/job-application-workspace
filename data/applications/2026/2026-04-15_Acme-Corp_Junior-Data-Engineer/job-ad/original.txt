@@ -1,0 +1,33 @@
+Junior Data Engineer — Acme Corp (Springfield, hybrid)
+
+About the role
+We are looking for a Junior Data Engineer to join the Data Platform team.
+You will work on the pipelines and models that power our internal
+analytics and our customer-facing reporting features. The team treats
+internal data products with the same rigour as customer-facing software:
+code review, tests, on-call rotation, design docs.
+
+What you will do
+- Build and maintain batch and streaming ETL pipelines.
+- Design and evolve dimensional models in our Snowflake warehouse.
+- Pair with analysts and product engineers to ship data features end-to-end.
+- Take part in a light on-call rotation for the platform's critical paths.
+
+What we are looking for
+- 1-3 years of experience writing production Python and SQL.
+- Hands-on experience with at least one cloud data warehouse (Snowflake,
+  BigQuery, Redshift, or similar).
+- Familiarity with dbt or an equivalent transformation framework.
+- Comfortable working in Git-based workflows with code review.
+- A pragmatic, evidence-based approach to debugging and design.
+
+Nice to have
+- Open-source contributions, especially in the data tooling space.
+- Experience with Airflow or another workflow orchestrator.
+- Exposure to infrastructure-as-code (Terraform, CDK).
+
+How to apply
+Send a CV and a short cover letter to careers@acme.example.
+
+(Note: this is a fictional job ad, included with the workspace template
+to demonstrate the application workflow.)

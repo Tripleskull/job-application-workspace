@@ -1,0 +1,56 @@
+% Formal block-style cover letter (English).
+% Traditional business-letter format: sender top-right, recipient and date
+% top-left, justified body, formal salutation and closing. Suited for
+% conservative industries (finance, law-adjacent, public sector) and any
+% role where signalling restraint matters more than design distinction.
+
+\documentclass[11pt,a4paper]{letter}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{parskip}
+
+% Sender block (printed top-right by \opening below).
+\signature{Jane Doe}
+\address{Jane Doe \\ {[Street, City, Postcode]} \\ {[+00 000 000 000]} \\ \href{mailto:jane.doe@example.com}{jane.doe@example.com}}
+
+\pagenumbering{gobble}
+\renewcommand{\today}{\number\day\space\ifcase\month\or January\or February\or March\or April\or May\or June\or July\or August\or September\or October\or November\or December\fi\space\number\year}
+
+\begin{document}
+
+\begin{letter}{[Hiring manager or team] \\ {[Company]} \\ {[Street, City, Postcode]}}
+
+\opening{Dear [Name or Hiring Team],}
+
+\textbf{Re: Application for [Role title]}
+
+\medskip
+
+I am writing to apply for the [Role title] position at [Company]. [One or two
+sentences linking your interest to the actual work in this role and to
+something concrete about the company — the team, the product, the problem,
+or a published commitment.]
+
+[Short paragraph about your background — what you do, the kinds of problems
+you solve, and the tools or approaches you bring. In a formal letter, prefer
+sentences over bullet lists; the rhythm should feel like a memo, not a deck.]
+
+[Short paragraph supporting the role with concrete proof — a project you
+delivered, a result you produced, a responsibility you carried. Name the
+context and the outcome.]
+
+[Short paragraph on the collaborative or stakeholder-facing dimension of
+your work — written communication, working across teams, mentoring,
+working in regulated or audited environments — whichever applies and
+matters for this role.]
+
+I would welcome the opportunity to discuss how I can contribute to
+[Company] in this role. Thank you for considering my application.
+
+\closing{Yours sincerely,}
+
+\end{letter}
+
+\end{document}

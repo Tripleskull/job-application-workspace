@@ -1,0 +1,111 @@
+% Minimalt artikel-CV (dansk).
+% Ingen eksterne pakker udover hvad enhver TeX-distribution leverer. Én
+% kolonne, ingen ikoner, ingen farver. "Den ingeniør der vil have sit CV
+% til at ligne en man page" — valget.
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[danish]{babel}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=2pt}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\pagenumbering{gobble}
+
+\newcommand{\role}[4]{%
+  \noindent\textbf{#1} \hfill #4 \\
+  \textit{#2}, #3 \par\smallskip}
+
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Jane Doe}}\\[2pt]
+[Din etliniede professionelle profil]\\[4pt]
+\href{mailto:jane.doe@example.com}{jane.doe@example.com}
+\quad\textbar\quad [+00 000 000 000]
+\quad\textbar\quad [By, Land]
+% \quad\textbar\quad \href{https://example.com/janedoe}{example.com/janedoe}
+\end{center}
+
+\section*{Profil}
+[To eller tre korte sætninger, der beskriver, hvem du er fagligt.
+Fokusér på hvad du laver, hvilke problemer du løser, og hvilken værdi
+du bringer. Skriv plansprogligt.]
+
+\section*{Erfaring}
+
+\role{[Stillingstitel]}{[Arbejdsgiver]}{[By]}{ÅÅÅÅ--nu}
+\begin{itemize}
+  \item {[Bullet om opgaver, teknologi eller resultat.]}
+  \item {[Bullet om opgaver, teknologi eller resultat.]}
+  \item {[Bullet om opgaver, teknologi eller resultat.]}
+\end{itemize}
+
+\role{[Tidligere stilling]}{[Arbejdsgiver]}{[By]}{ÅÅÅÅ--ÅÅÅÅ}
+\begin{itemize}
+  \item {[Bullet om opgaver, teknologi eller resultat.]}
+  \item {[Bullet om opgaver, teknologi eller resultat.]}
+\end{itemize}
+
+\section*{Uddannelse}
+
+\role{[Uddannelsens titel]}{[Institution]}{[By]}{ÅÅÅÅ--ÅÅÅÅ}
+\noindent [En eller to linjer om fokusområder, metoder eller relevante kurser.]
+
+\medskip
+\role{[Tidligere uddannelse]}{[Institution]}{[By]}{ÅÅÅÅ--ÅÅÅÅ}
+
+\section*{Kompetencer}
+
+\noindent
+\textbf{Sprog:} [fx Python, TypeScript, Go]\\
+\textbf{Frameworks:} [fx React, FastAPI, Spring]\\
+\textbf{Data \& platform:} [fx PostgreSQL, Kafka, Snowflake]\\
+\textbf{Cloud \& infra:} [fx AWS, Terraform, Docker]\\
+\textbf{Værktøjer:} [fx Git, GitHub Actions, pytest]
+
+\section*{Sprog}
+\noindent
+[Sprog] (Modersmål) \quad\textbullet\quad [Sprog] (Flydende) \quad\textbullet\quad [Sprog] (Samtaleniveau)
+
+% Valgfrie sektioner — kommentér ind efter behov.
+
+% \section*{Open source}
+% \begin{itemize}
+%   \item \textbf{[Projektnavn]} — [kort beskrivelse, link]
+% \end{itemize}
+
+% \section*{Udvalgte projekter}
+% \role{[Projekttitel]}{[Sammenhæng]}{}{ÅÅÅÅ}
+% \noindent [Kort beskrivelse i et afsnit.]
+
+% \section*{Publikationer}
+% \begin{itemize}
+%   \item {[Forfatterliste]}, \textit{[Titel]}, [Sted], ÅÅÅÅ.
+% \end{itemize}
+
+% \section*{Foredrag}
+% \begin{itemize}
+%   \item {[Foredragstitel]}, \textit{[Arrangement]}, ÅÅÅÅ.
+% \end{itemize}
+
+% \section*{Certificeringer}
+% \begin{itemize}
+%   \item {[Certificering]}, [Udsteder], ÅÅÅÅ.
+% \end{itemize}
+
+% \section*{Priser}
+% \begin{itemize}
+%   \item {[Pris]}, [Udsteder], ÅÅÅÅ.
+% \end{itemize}
+
+% \section*{Frivilligt arbejde}
+% \role{[Rolle]}{[Organisation]}{[By]}{ÅÅÅÅ--nu}
+
+\end{document}
